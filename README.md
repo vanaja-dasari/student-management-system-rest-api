@@ -62,6 +62,6 @@ The backend REST APIs are integrated with an Angular frontend to perform student
 
 ## Author
 
-Teja Chinthakindi
+Dasari Vanaja
 
-GitHub: https://github.com/TEJA-1PER
+GitHub: https://github.com/vanaja-dasari/student-management-system-rest-api
